@@ -4,16 +4,19 @@
   --accent: #6ee7b7;
 }
 
-body {
-  background: var(--bg);
-  color: var(--text);
-  font-family: system-ui, sans-serif;
-}
-
 nav {
   display: flex;
   gap: 20px;
   padding: 16px 24px;
+  position: sticky;
+  top: 0;
+  background: var(--bg);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
 }
 
 nav a {
@@ -40,4 +43,10 @@ section {
 
 html {
   scroll-behavior: smooth;
+}
+
+header,
+section {
+  max-width: 900px;
+  margin: 0 auto;
 }

@@ -9,3 +9,35 @@ body {
   color: var(--text);
   font-family: system-ui, sans-serif;
 }
+
+nav {
+  display: flex;
+  gap: 20px;
+  padding: 16px 24px;
+}
+
+nav a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+header {
+  padding: 80px 24px;
+}
+
+h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+section {
+  padding: 60px 24px;
+}
+
+html {
+  scroll-behavior: smooth;
+}

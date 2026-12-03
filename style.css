@@ -89,3 +89,14 @@ a {
   section { padding: 40px 20px; }
   nav { flex-wrap: wrap; }
 }
+
+.stats {
+  display: flex;
+  gap: 32px;
+}
+
+.stats strong {
+  display: block;
+  font-size: 2rem;
+  color: var(--accent);
+}
